@@ -4,4 +4,4 @@ resolver = "3"
 version = "0.1.0"
 edition = "2024"
 
-members = ["day1"]
+members = ["day1", "day2"]
